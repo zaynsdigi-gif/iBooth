@@ -1,0 +1,17 @@
+{
+  "name": "ibooth",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "ios:add": "cap add ios --packagemanager SPM",
+    "ios:sync": "cap sync ios",
+    "build:unsigned": "bash scripts/build-unsigned-ipa.sh"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+ios/
+builds/*
+!builds/.gitkeep
+.DS_Store
